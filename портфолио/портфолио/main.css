@@ -1,0 +1,44 @@
+.hero{
+    display: flex;
+    font-family: 'Nunito';
+}
+.P_hero{
+    color: rgb(242, 207, 8);
+}
+
+.Button_hero{
+    background-color: rgb(242, 207, 8);
+    width: 115px;
+    height: 43px;
+    border-radius: 8px;
+}
+h2{
+    display: flex;
+    justify-content: center;
+} 
+.card-image1 {
+    justify-items: right;
+}
+.Img_footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+
+.p_Footer{
+        display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-about{
+    display: block;
+    margin: 49px 52px;
+    padding: 40px 23px;
+        gap: 78px;
+}
+section{
+    display: block;
+
+}
